@@ -565,7 +565,7 @@ RemindMe relies on Apple (CloudKit, iCloud, App Store, StoreKit) and Microsoft A
             { 
                 name: "MML - RemindMe", 
                 group: "longevity", 
-                price: "£4.99", 
+                price: "£8.99/month or £79.99/year", 
                 image: "images/RemindMeCard.png", 
                 privacyPolicy: "RemindMe_Privacy_Policy.md",
                 termsOfService: "RemindMe_Terms_of_Service.md",
@@ -610,23 +610,36 @@ RemindMe relies on Apple (CloudKit, iCloud, App Store, StoreKit) and Microsoft A
             { name: "MML - EliteMe-Football", group: "performance", price: "£29.99", desc: "Performance science." },
             { name: "MML - AnalyzeMe - Diving", group: "performance", price: "£49.99", desc: "Biomechanical feedback." },
             { name: "MML - AnalyzeMe - Trampoline", group: "performance", price: "£49.99", desc: "Kinematic analysis." },
-            { name: "MML - AnalyzeMe - Gymnastics", group: "performance", price: "£49.99", desc: "Precision feedback." }
+            { name: "MML - AnalyzeMe - Gymnastics", group: "performance", price: "£49.99", desc: "Precision feedback." },
+            { name: "MML - ReplayMe", group: "performance", image: "images/ReplayMeCard.png", imagePosition: "center 44%", darkCard: true, pageUrl: "replayme.html", desc: "Instant hands-free delayed video replay for coaches on iPad and iPhone." }
         ];
 
         let currentActiveApp = null;
         const grid = document.getElementById('app-grid');
 
         appData.forEach(app => {
-            const card = document.createElement('div');
+            const card = document.createElement(app.pageUrl ? 'a' : 'div');
             card.className = `card group-${app.group}`;
+            if (app.pageUrl) {
+                card.href = app.pageUrl;
+                card.style.textDecoration = 'none';
+            }
             if (app.image) {
                 card.classList.add('card-with-image');
-                card.style.backgroundImage = `linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.6)), url('${app.image}')`;
+                card.style.backgroundImage = `linear-gradient(to bottom, rgba(0,0,0,0), rgba(0,0,0,0.45)), url('${app.image}')`;
                 card.style.backgroundSize = 'cover';
-                card.style.backgroundPosition = 'center';
+                card.style.backgroundPosition = app.imagePosition || 'center';
             }
-            card.innerHTML = `<div class="card-overlay"><h2 style="margin:0; font-size:1.1rem">${app.name}</h2></div>`;
-            card.onclick = () => openModal(app);
+            if (app.darkCard) {
+                card.style.borderColor = 'rgba(60, 200, 216, 0.55)';
+                card.style.boxShadow = '0 0 22px rgba(60, 200, 216, 0.2)';
+                card.innerHTML = `<div class="card-overlay" style="background: rgba(18, 48, 74, 0.72); border: 1px solid rgba(60, 200, 216, 0.35); color: #f2f6fa;"><h2 style="margin:0; font-size:1.1rem">${app.name}</h2></div>`;
+            } else {
+                card.innerHTML = `<div class="card-overlay"><h2 style="margin:0; font-size:1.1rem">${app.name}</h2></div>`;
+            }
+            if (!app.pageUrl) {
+                card.onclick = () => openModal(app);
+            }
             grid.appendChild(card);
         });
 

@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - ReplayMe | Mettle &amp; Mind Labs</title>
+    <meta name="description"
+        content="Terms of Service for the ReplayMe iPad and iPhone app by Peak Geek Ltd / Mettle & Mind Labs.">
+    <link rel="icon" type="image/png" href="images/ReplayMeIcon.png">
+    <style>
+        :root {
+            --bg-main: #0b1e2d;
+            --bg-card: #12304a;
+            --bg-deep: #081724;
+            --accent: #3cc8d8;
+            --accent-orange: #ff8a3d;
+            --text-main: #f2f6fa;
+            --text-body: #d3e1ec;
+            --text-muted: #9fb6c6;
+            --border-subtle: rgba(159, 182, 198, 0.14);
+            --border-accent: rgba(60, 200, 216, 0.34);
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            background-image: radial-gradient(ellipse 75% 360px at 50% 0%, rgba(60, 200, 216, 0.11), transparent 72%);
+            background-repeat: no-repeat;
+            color: var(--text-body);
+            line-height: 1.75;
+        }
+
+        header {
+            padding: 1.25rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(159, 182, 198, 0.12);
+            background: rgba(8, 23, 36, 0.86);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            gap: 16px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            background: var(--bg-card);
+            border-radius: 28px;
+            border: 1px solid var(--border-subtle);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.42);
+        }
+
+        .policy-nav-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+            margin-bottom: 26px;
+            border-bottom: 1px solid var(--border-subtle);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .policy-back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(60, 200, 216, 0.14);
+            border: 1px solid rgba(60, 200, 216, 0.4);
+            color: var(--accent);
+            padding: 8px 18px;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.94rem;
+            transition: all 0.2s ease;
+        }
+
+        .policy-back-btn:hover {
+            background: rgba(60, 200, 216, 0.28);
+            color: white;
+            transform: translateX(-2px);
+        }
+
+        .policy-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .policy-action-btn {
+            background: rgba(8, 23, 36, 0.65);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-body);
+            padding: 8px 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 0.86rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .policy-action-btn:hover {
+            background: rgba(60, 200, 216, 0.18);
+            border-color: var(--accent);
+            color: white;
+        }
+
+        .policy-h1 {
+            font-size: clamp(1.9rem, 4vw, 2.4rem);
+            margin-top: 0;
+            margin-bottom: 8px;
+            background: linear-gradient(95deg, #f2f6fa 35%, #3cc8d8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1.2;
+        }
+
+        .policy-meta {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-top: 0;
+            margin-bottom: 24px;
+        }
+
+        .policy-h2 {
+            font-size: 1.35rem;
+            color: var(--accent);
+            margin-top: 34px;
+            margin-bottom: 12px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(60, 200, 216, 0.22);
+        }
+
+        .policy-p {
+            margin: 0 0 16px;
+            color: var(--text-body);
+        }
+
+        .policy-ul {
+            padding-left: 22px;
+            margin: 0 0 20px;
+        }
+
+        .policy-ul li {
+            margin-bottom: 10px;
+            line-height: 1.65;
+        }
+
+        .policy-link {
+            color: var(--accent);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            transition: color 0.2s ease;
+        }
+
+        .policy-link:hover {
+            color: var(--accent-orange);
+        }
+
+        .policy-footer-nav {
+            margin-top: 38px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                margin: 20px 14px;
+                padding: 24px 20px;
+                border-radius: 22px;
+            }
+
+            header {
+                padding: 1rem 1.25rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" style="text-decoration: none; color: white;">
+            <h1 style="margin: 0; font-size: 1.4rem; letter-spacing: 0.8px;">MettleAndMindLab</h1>
+        </a>
+        <a href="mailto:support@mettleandmindlab.com"
+            style="color: var(--accent); text-decoration: none; font-weight: 600;">Support</a>
+    </header>
+
+    <div class="container">
+        <div class="policy-nav-bar">
+            <a href="replayme.html" class="policy-back-btn">
+                <span>&#8592;</span> Back to ReplayMe
+            </a>
+            <div class="policy-actions">
+                <a href="ReplayMe_Privacy_Policy.html" class="policy-action-btn">Privacy Policy</a>
+                <a href="ReplayMe_Terms_of_Service.md" target="_blank" class="policy-action-btn"
+                    title="View raw Markdown file">Raw .md</a>
+            </div>
+        </div>
+
+        <h1 class="policy-h1">Terms of Service for ReplayMe</h1>
+        <p class="policy-meta"><strong>Last updated:</strong> 14 December 2026</p>
+
+        <h2 class="policy-h2">About these terms</h2>
+        <p class="policy-p">
+            By downloading or using ReplayMe you agree to these terms. If you do not agree, please do not use the app.
+        </p>
+        <p class="policy-p">
+            ReplayMe is published by <strong>Peak Geek Ltd</strong>, trading as <strong>Mettle &amp; Mind Labs</strong>
+            ("we", "us"), a company registered in England and Wales and based in Sheffield, United Kingdom.
+        </p>
+        <p class="policy-p">
+            These terms sit alongside Apple's
+            <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank"
+                rel="noopener noreferrer" class="policy-link">Licensed Application End User License Agreement</a> (the
+            "Apple EULA"), which applies to every App Store app. Where these terms and the Apple EULA differ, these
+            terms apply between you and us, but nothing here reduces Apple's rights under the Apple EULA. Our
+            <a href="ReplayMe_Privacy_Policy.html" class="policy-link">Privacy Policy</a> explains how the app handles
+            information.
+        </p>
+
+        <h2 class="policy-h2">Your licence, purchase and refunds</h2>
+        <p class="policy-p">
+            When you buy ReplayMe you get a personal, non-transferable licence to use it on Apple devices you own or
+            control, as the Apple EULA and Apple's Family Sharing rules allow. A club or school may use it on devices it
+            owns for its own coaching.
+        </p>
+        <p class="policy-p">
+            You may not copy, resell, rent out, reverse-engineer or modify the app, except where the law allows it. We,
+            or our licensors, own the app, its name, icon and content.
+        </p>
+        <p class="policy-p">
+            Apple takes payment and handles all refunds. To ask for a refund, use
+            <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener noreferrer"
+                class="policy-link">Apple's Report a Problem page</a>. Your price includes all current features,
+            including the iPhone remote and iPhone camera modes, with no subscription.
+        </p>
+
+        <h2 class="policy-h2">Your responsibilities when filming</h2>
+        <p class="policy-p">
+            You, your club or programme are responsible for how ReplayMe is used, and for every recording made with it.
+            We never see your video and cannot control what is filmed.
+        </p>
+        <p class="policy-p">You agree that you will:</p>
+        <ul class="policy-ul">
+            <li>get any consent needed from the people you film, including from a parent or guardian for anyone under
+                18;</li>
+            <li>follow the safeguarding, photography and filming rules of your club, school, venue and governing body;
+            </li>
+            <li>comply with data protection law for the clips you keep and share, as the person in charge of them;</li>
+            <li>keep clips secure, retain them only as long as needed, and delete them when no longer needed;</li>
+            <li>not film anyone in changing rooms, toilets or any place where people expect privacy;</li>
+            <li>use the app for lawful coaching, training and analysis only.</li>
+        </ul>
+        <p class="policy-p">
+            You are responsible for keeping your devices secure, including turning on the Clips lock where others may
+            use the device.
+        </p>
+
+        <h2 class="policy-h2">Your content and acceptable use</h2>
+        <p class="policy-p">
+            The clips you make belong to you (or to whoever owns them under your arrangements with athletes and your
+            club). We claim no rights in them and never receive them.
+        </p>
+        <p class="policy-p">You must not use ReplayMe to:</p>
+        <ul class="policy-ul">
+            <li>record anyone secretly or without the consent the law requires;</li>
+            <li>create, keep or share indecent, abusive or harassing material;</li>
+            <li>break anyone's privacy, copyright or other rights;</li>
+            <li>break any law or the rules of any venue you film in.</li>
+        </ul>
+        <p class="policy-p">We may report suspected illegal use to the authorities if we become aware of it.</p>
+
+        <h2 class="policy-h2">Safety and coaching</h2>
+        <p class="policy-p">
+            ReplayMe is a video tool to support coaching. It does not give coaching, medical or safety advice, and it
+            does not replace proper supervision.
+        </p>
+        <ul class="policy-ul">
+            <li>Always keep your attention on the athletes and the session. Do not rely on the device to supervise
+                anyone.</li>
+            <li>Mount the device, tripod and any cables safely, away from water, walkways and landing areas.</li>
+            <li>Keep devices within their safe operating temperature. Long sessions, bright sun and high frame rates can
+                make a device hot; stop if it warns you.</li>
+            <li>Delays, frame rates and battery life vary by device and conditions. The app may occasionally drop
+                frames, stop or fail to save a clip.</li>
+        </ul>
+
+        <h2 class="policy-h2">Our responsibility to you</h2>
+        <p class="policy-p">
+            If you are a consumer in the UK, you have legal rights for digital content: it must be as described, fit for
+            purpose and of satisfactory quality. Nothing in these terms affects those rights.
+            <a href="https://www.citizensadvice.org.uk/" target="_blank" rel="noopener noreferrer"
+                class="policy-link">Citizens Advice</a> can explain them.
+        </p>
+        <p class="policy-p">
+            We do not exclude or limit our liability where it would be unlawful to do so, including for death or
+            personal injury caused by our negligence, or for fraud.
+        </p>
+        <p class="policy-p">Otherwise:</p>
+        <ul class="policy-ul">
+            <li>we are not responsible for loss or damage that was not foreseeable, or that was caused by you not
+                following these terms;</li>
+            <li>we are not responsible for lost or deleted clips, including clips lost when a device is lost, reset or
+                the app is deleted, because clips are kept only on your device and are not backed up;</li>
+            <li>we are not responsible for how you, or anyone you share clips with, use recordings;</li>
+            <li>if you use the app for a business, club or organisation, we are not liable for loss of profit, business
+                or opportunity, and our total liability to you is limited to the price you paid for the app.</li>
+        </ul>
+
+        <h2 class="policy-h2">Updates and changes</h2>
+        <p class="policy-p">
+            We may release updates to fix problems, keep up with new iPadOS and iOS versions, or improve the app. Some
+            features may need a recent device or operating system. We may update these terms; the date at the top shows
+            the latest version, and if a change matters to you we will tell you in the app or on the website.
+        </p>
+
+        <h2 class="policy-h2">Ending your use</h2>
+        <p class="policy-p">
+            You can stop using ReplayMe at any time by deleting it, which also deletes its clips from the device. If you
+            seriously break these terms, your right to use the app ends.
+        </p>
+
+        <h2 class="policy-h2">Law and disputes</h2>
+        <p class="policy-p">
+            These terms are governed by the law of England and Wales. If you live in Scotland or Northern Ireland, you
+            can also bring claims in your local courts. Please contact us first so we can try to put things right.
+        </p>
+
+        <h2 class="policy-h2">Apple</h2>
+        <p class="policy-p">
+            Apple and its subsidiaries are third-party beneficiaries of these terms and can enforce them. Apple has no
+            duty to provide maintenance or support for ReplayMe and is not responsible for any claims about it; we are.
+        </p>
+
+        <h2 class="policy-h2">Contact</h2>
+        <p class="policy-p"><strong>Email:</strong> <a href="mailto:support@mettleandmindlab.com"
+                class="policy-link">support@mettleandmindlab.com</a></p>
+        <p class="policy-p"><strong>Company:</strong> Peak Geek Ltd, trading as Mettle &amp; Mind Labs</p>
+        <p class="policy-p"><strong>Location:</strong> Sheffield, United Kingdom</p>
+
+        <div class="policy-footer-nav">
+            <a href="replayme.html" class="policy-back-btn">
+                <span>&#8592;</span> Back to ReplayMe
+            </a>
+            <button class="policy-action-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <span>&#8593;</span> Back to top
+            </button>
+        </div>
+    </div>
+
+</body>
+
+</html>
+

@@ -6,32 +6,54 @@
     <title>Privacy Policy - RemindMe | Mettle & Mind Lab</title>
     <meta name="description" content="Privacy Policy for RemindMe iOS/iPadOS app by Peak Geek Ltd / Mettle & Mind Lab.">
     <style>
-        body { 
-            margin: 0; 
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
-            background-color: #1a2236; 
-            color: #cbd5e1;
+        :root {
+            --bg-main: #dcf2f2;
+            --bg-card: #ffffff;
+            --bg-soft: #f2fafa;
+            --accent: #2f8f8f;
+            --accent-dark: #236e6f;
+            --text-main: #132a2e;
+            --text-body: #334e53;
+            --text-muted: #5a767b;
+            --border-subtle: #c9e3e3;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            background-image: linear-gradient(180deg, #d6f0ef 0%, #e7f6f6 420px, #dcf2f2 100%);
+            color: var(--text-body);
             line-height: 1.75;
         }
 
-        header { 
-            padding: 2rem; 
-            display: flex; 
-            justify-content: space-between; 
-            align-items: center; 
-            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
-            background: rgba(15, 23, 42, 0.6);
-            backdrop-filter: blur(10px);
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 1.05rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(47, 143, 143, 0.16);
+            background: rgba(255, 255, 255, 0.86);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            gap: 16px;
         }
 
         .container {
             max-width: 900px;
             margin: 40px auto;
             padding: 40px;
-            background: #1e293b;
+            background: var(--bg-card);
             border-radius: 28px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+            border: 1px solid rgba(47, 143, 143, 0.18);
+            box-shadow: 0 14px 36px rgba(19, 54, 58, 0.08);
         }
 
         .policy-nav-bar {
@@ -39,8 +61,8 @@
             justify-content: space-between;
             align-items: center;
             padding-bottom: 20px;
-            margin-bottom: 25px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            margin-bottom: 26px;
+            border-bottom: 1px solid var(--border-subtle);
             flex-wrap: wrap;
             gap: 12px;
         }
@@ -49,79 +71,82 @@
             display: inline-flex;
             align-items: center;
             gap: 8px;
-            background: rgba(56, 189, 248, 0.15);
-            border: 1px solid rgba(56, 189, 248, 0.4);
-            color: #38bdf8;
+            background: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            color: var(--accent-dark);
             padding: 8px 18px;
-            border-radius: 12px;
+            border-radius: 999px;
             text-decoration: none;
             font-weight: 600;
-            font-size: 0.95rem;
+            font-size: 0.94rem;
             transition: all 0.2s ease;
         }
         .policy-back-btn:hover {
-            background: rgba(56, 189, 248, 0.3);
+            background: var(--accent);
+            border-color: var(--accent);
             color: white;
-            transform: translateX(-3px);
+            transform: translateX(-2px);
         }
 
         .policy-action-btn {
-            background: rgba(255, 255, 255, 0.08);
-            border: 1px solid rgba(255, 255, 255, 0.15);
-            color: #cbd5e1;
+            background: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-body);
             padding: 8px 14px;
             border-radius: 10px;
             text-decoration: none;
-            font-size: 0.85rem;
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
             transition: all 0.2s ease;
             display: inline-flex;
             align-items: center;
             gap: 6px;
         }
         .policy-action-btn:hover {
-            background: rgba(255, 255, 255, 0.18);
+            background: var(--accent);
+            border-color: var(--accent);
             color: white;
         }
 
         .policy-h1 {
-            font-size: 2.3rem;
+            font-size: clamp(1.9rem, 4vw, 2.35rem);
             margin-top: 0;
             margin-bottom: 12px;
-            background: linear-gradient(to right, #38bdf8, #fed6e3);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            color: var(--text-main);
+            line-height: 1.2;
         }
 
         .policy-h2 {
-            font-size: 1.4rem;
-            color: #38bdf8;
-            margin-top: 36px;
+            font-size: 1.35rem;
+            color: var(--accent-dark);
+            margin-top: 34px;
             margin-bottom: 12px;
             padding-bottom: 6px;
-            border-bottom: 1px solid rgba(56, 189, 248, 0.2);
+            border-bottom: 1px solid var(--border-subtle);
         }
 
         .policy-h3 {
-            font-size: 1.15rem;
-            color: #f1f5f9;
+            font-size: 1.12rem;
+            color: var(--text-main);
             margin-top: 24px;
             margin-bottom: 10px;
         }
 
         .policy-p {
-            margin-bottom: 16px;
-            color: #cbd5e1;
+            margin: 0 0 16px;
+            color: var(--text-body);
         }
 
         .policy-hr {
             border: none;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            border-top: 1px solid var(--border-subtle);
             margin: 28px 0;
         }
 
         .policy-ul {
             padding-left: 22px;
-            margin-bottom: 20px;
+            margin: 0 0 20px;
         }
 
         .policy-ul li {
@@ -131,10 +156,10 @@
 
         .table-container {
             overflow-x: auto;
-            margin: 25px 0;
-            border-radius: 14px;
-            border: 1px solid rgba(56, 189, 248, 0.25);
-            background: #0f172a;
+            margin: 24px 0;
+            border-radius: 16px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-card);
         }
 
         .policy-table {
@@ -142,20 +167,21 @@
             border-collapse: collapse;
             text-align: left;
             font-size: 0.92rem;
+            min-width: 540px;
         }
 
         .policy-table th {
-            background: rgba(56, 189, 248, 0.15);
-            color: #38bdf8;
+            background: #e8f6f6;
+            color: var(--accent-dark);
             padding: 14px 18px;
-            font-weight: 600;
-            border-bottom: 1px solid rgba(56, 189, 248, 0.3);
+            font-weight: 700;
+            border-bottom: 1px solid var(--border-subtle);
         }
 
         .policy-table td {
             padding: 14px 18px;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
-            color: #cbd5e1;
+            border-bottom: 1px solid #e6f2f2;
+            color: var(--text-body);
             vertical-align: top;
         }
 
@@ -164,51 +190,66 @@
         }
 
         .policy-link {
-            color: #38bdf8;
+            color: var(--accent-dark);
             text-decoration: underline;
             text-underline-offset: 3px;
+            font-weight: 600;
             transition: color 0.2s ease;
         }
 
         .policy-link:hover {
-            color: #fed6e3;
+            color: var(--accent);
         }
 
         code {
-            background: #0f172a;
-            color: #38bdf8;
+            background: #e4f4f4;
+            color: var(--accent-dark);
             padding: 2px 7px;
             border-radius: 6px;
             font-size: 0.88em;
-            border: 1px solid rgba(56, 189, 248, 0.25);
+            border: 1px solid var(--border-subtle);
             font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
         }
 
         .policy-footer-nav {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 38px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border-subtle);
             display: flex;
             justify-content: space-between;
             align-items: center;
             flex-wrap: wrap;
             gap: 15px;
         }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 1rem 1.25rem;
+            }
+            .container {
+                margin: 20px 14px;
+                padding: 24px 20px;
+                border-radius: 22px;
+            }
+        }
     </style>
 </head>
 <body>
 
     <header>
-        <h1 style="margin:0; letter-spacing: 1px; font-size:1.5rem;"><a href="index.html" style="color:white; text-decoration:none;">MettleAndMindLab</a></h1>
-        <a href="mailto:contact@mettleandmindlab.com" style="color:#38bdf8; text-decoration:none; font-weight:bold;">Contact Me</a>
+        <h1 style="margin:0; letter-spacing: 0.6px; font-size:1.38rem;"><a href="index.html" style="color:var(--text-main); text-decoration:none;">MettleAndMindLab</a></h1>
+        <a href="mailto:support@mettleandmindlab.com" style="color:var(--accent-dark); text-decoration:none; font-weight:600;">Support</a>
     </header>
 
     <div class="container">
         <div class="policy-nav-bar">
-            <a href="index.html" class="policy-back-btn">
-                <span>&#8592;</span> Back to Portfolio
+            <a href="remindme.html" class="policy-back-btn">
+                <span>&#8592;</span> Back to RemindMe
             </a>
-            <div style="display:flex; gap:10px;">
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a href="RemindMe_Terms_of_Service.html" class="policy-action-btn">
+                    Terms of Service
+                </a>
                 <a href="RemindMe_Privacy_Policy.md" target="_blank" class="policy-action-btn">
                     <span>&#128196;</span> Raw .md
                 </a>
@@ -340,8 +381,8 @@
         <p class="policy-p"><strong>Location:</strong> Sheffield, United Kingdom</p>
 
         <div class="policy-footer-nav">
-            <a href="index.html" class="policy-back-btn">
-                <span>&#8592;</span> Back to Portfolio
+            <a href="remindme.html" class="policy-back-btn">
+                <span>&#8592;</span> Back to RemindMe
             </a>
             <button class="policy-action-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
                 <span>&#8593;</span> Back to top
