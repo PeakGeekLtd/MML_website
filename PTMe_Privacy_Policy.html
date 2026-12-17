@@ -1,0 +1,537 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - PT Me | Mettle &amp; Mind Labs</title>
+    <meta name="description"
+        content="Privacy Policy for the PT Me iPhone app by Peak Geek Ltd / Mettle & Mind Labs.">
+    <link rel="icon" type="image/png" href="images/PTMeIcon.png">
+    <style>
+        :root {
+            --bg-main: #faf2f2;
+            --bg-card: #ffffff;
+            --bg-soft: #fdf7f7;
+            --accent: #b32828;
+            --accent-dark: #8c191a;
+            --text-main: #241415;
+            --text-body: #4d393a;
+            --text-muted: #7a6263;
+            --border-subtle: #ebd7d7;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-main);
+            background-image: linear-gradient(180deg, #f5e5e5 0%, #fcf8f8 420px, #faf2f2 100%);
+            color: var(--text-body);
+            line-height: 1.75;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 1.05rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(179, 40, 40, 0.14);
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            gap: 16px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            background: var(--bg-card);
+            border-radius: 28px;
+            border: 1px solid rgba(179, 40, 40, 0.14);
+            box-shadow: 0 14px 36px rgba(66, 18, 18, 0.07);
+        }
+
+        .policy-nav-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-bottom: 20px;
+            margin-bottom: 26px;
+            border-bottom: 1px solid var(--border-subtle);
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .policy-back-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            color: var(--accent-dark);
+            padding: 8px 18px;
+            border-radius: 999px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.94rem;
+            transition: all 0.2s ease;
+        }
+
+        .policy-back-btn:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: white;
+            transform: translateX(-2px);
+        }
+
+        .policy-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .policy-action-btn {
+            background: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            color: var(--text-body);
+            padding: 8px 14px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-size: 0.86rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .policy-action-btn:hover {
+            background: var(--accent);
+            border-color: var(--accent);
+            color: white;
+        }
+
+        .policy-h1 {
+            font-size: clamp(1.9rem, 4vw, 2.35rem);
+            margin-top: 0;
+            margin-bottom: 8px;
+            color: var(--text-main);
+            line-height: 1.2;
+        }
+
+        .policy-meta {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+            margin-top: 0;
+            margin-bottom: 22px;
+        }
+
+        .policy-h2 {
+            font-size: 1.35rem;
+            color: var(--accent-dark);
+            margin-top: 34px;
+            margin-bottom: 12px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .policy-p {
+            margin: 0 0 16px;
+            color: var(--text-body);
+        }
+
+        .policy-ul {
+            padding-left: 22px;
+            margin: 0 0 20px;
+        }
+
+        .policy-ul li {
+            margin-bottom: 10px;
+            line-height: 1.65;
+        }
+
+        .summary-box {
+            background: var(--bg-soft);
+            border: 1px solid var(--border-subtle);
+            border-radius: 18px;
+            padding: 20px 24px;
+            margin: 20px 0 24px;
+        }
+
+        .summary-box .policy-ul {
+            margin-bottom: 0;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin: 22px 0;
+            border-radius: 16px;
+            border: 1px solid var(--border-subtle);
+            background: var(--bg-card);
+        }
+
+        .policy-table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: left;
+            font-size: 0.92rem;
+            min-width: 540px;
+        }
+
+        .policy-table th {
+            background: #f8ebeb;
+            color: var(--accent-dark);
+            padding: 14px 18px;
+            font-weight: 700;
+            border-bottom: 1px solid var(--border-subtle);
+        }
+
+        .policy-table td {
+            padding: 14px 18px;
+            border-bottom: 1px solid #f2e4e4;
+            color: var(--text-body);
+            vertical-align: top;
+        }
+
+        .policy-table td:first-child {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        .policy-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .policy-link {
+            color: var(--accent-dark);
+            text-decoration: underline;
+            text-underline-offset: 3px;
+            font-weight: 600;
+            transition: color 0.2s ease;
+        }
+
+        .policy-link:hover {
+            color: var(--accent);
+        }
+
+        .policy-footer-nav {
+            margin-top: 38px;
+            padding-top: 22px;
+            border-top: 1px solid var(--border-subtle);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        @media (max-width: 768px) {
+            header {
+                padding: 1rem 1.25rem;
+            }
+
+            .container {
+                margin: 20px 14px;
+                padding: 24px 20px;
+                border-radius: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 style="margin:0; letter-spacing: 0.5px; font-size:1.36rem;"><a href="index.html"
+                style="color:var(--text-main); text-decoration:none;">MettleAndMindLab</a></h1>
+        <a href="mailto:support@mettleandmindlab.com"
+            style="color:var(--accent-dark); text-decoration:none; font-weight:600;">Support</a>
+    </header>
+
+    <div class="container">
+        <div class="policy-nav-bar">
+            <a href="ptme.html" class="policy-back-btn">
+                <span>&#8592;</span> Back to PT Me
+            </a>
+            <div class="policy-actions">
+                <a href="PTMe_Terms_of_Service.html" class="policy-action-btn">Terms of Service</a>
+                <a href="PTMe_Privacy_Policy.md" target="_blank" class="policy-action-btn"
+                    title="View raw Markdown file">Raw .md</a>
+            </div>
+        </div>
+
+        <h1 class="policy-h1">Privacy Policy for PT Me</h1>
+        <p class="policy-meta"><strong>Last updated:</strong> 17 December 2026</p>
+
+        <p class="policy-p">
+            PT Me is published by <strong>Peak Geek Ltd</strong>, trading as <strong>Mettle &amp; Mind Labs</strong>
+            ("we", "us", "our"), a company registered in England and Wales and based in Sheffield, United Kingdom. This
+            policy explains what information PT Me handles, how it is protected, and the choices you control. It applies
+            to the PT Me app for iPhone and the PT Me website at
+            <a href="ptme.html" class="policy-link">mettleandmindlab.com/ptme.html</a>.
+        </p>
+        <p class="policy-p">
+            If you have questions about this policy or your data, contact us at
+            <a href="mailto:support@mettleandmindlab.com" class="policy-link">support@mettleandmindlab.com</a>.
+        </p>
+
+        <h2 class="policy-h2">1. The short version</h2>
+        <div class="summary-box">
+            <ul class="policy-ul">
+                <li><strong>Apple Health data stays private on your phone.</strong> Connecting Apple Health / Apple
+                    Watch is completely optional. Physiology data derived from Apple Health for your Readiness score
+                    stays on your device, is cleared when you sign out, and is never sold, shared with advertisers, or
+                    sent to AI models.</li>
+                <li><strong>You choose how meals are analysed.</strong> Nutritional analysis can run privately
+                    <strong>on-device</strong> (so your meal descriptions never leave your iPhone), or via a
+                    <strong>cloud LLM</strong> when you choose cloud analysis.</li>
+                <li><strong>Cloud backup is under your control.</strong> Your training logs, nutrition entries, habits,
+                    and settings can be backed up securely on Microsoft Azure so your progress moves with you to a new
+                    phone — and you can export your data or delete your cloud data and account at any time.</li>
+                <li><strong>No adverts, no data selling, no tracking SDKs.</strong> PT Me does not sell your personal
+                    information and contains no third-party advertising or cross-app tracking code.</li>
+            </ul>
+        </div>
+
+        <h2 class="policy-h2">2. Who we are</h2>
+        <p class="policy-p">
+            PT Me is developed and operated by <strong>Peak Geek Ltd</strong>, trading as <strong>Mettle &amp; Mind
+                Labs</strong>, based in Sheffield, United Kingdom. For the purposes of UK GDPR and the Data Protection
+            Act 2018, we are the <strong>data controller</strong> for the account and backup information you choose to
+            store with us.
+        </p>
+
+        <h2 class="policy-h2">3. Information PT Me handles</h2>
+        <div class="table-container">
+            <table class="policy-table">
+                <thead>
+                    <tr>
+                        <th>Information</th>
+                        <th>Why PT Me uses it</th>
+                        <th>Where it is kept</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Account details (email address, display name)</td>
+                        <td>To create your account, link your subscription, and enable backup and restore across devices
+                        </td>
+                        <td>Secure database hosted on Microsoft Azure. We do <strong>not</strong> store your plain-text
+                            password.</td>
+                    </tr>
+                    <tr>
+                        <td>Training &amp; habit data (fitness level 1–12, workouts, duration &amp; RPE, training load,
+                            personal bests, daily habits, points, streaks, SMART goals)</td>
+                        <td>To run your programmes, track workload and progress, and sync across device backups</td>
+                        <td>On your device, with optional secure cloud backup on Microsoft Azure</td>
+                    </tr>
+                    <tr>
+                        <td>Nutrition &amp; Kitchen data (logged meals, macro targets, saved recipes, Kitchen ingredient
+                            list)</td>
+                        <td>To track daily totals against your targets and generate Make a Meal suggestions</td>
+                        <td>On your device, with optional cloud backup on Microsoft Azure</td>
+                    </tr>
+                    <tr>
+                        <td>Body measurements &amp; progress photos (optional weight, height, age, body fat,
+                            Front/Side/Back photos)</td>
+                        <td>To calculate macro targets and let you review your own progress over time</td>
+                        <td>Stored under your account; deleting a progress photo removes it permanently</td>
+                    </tr>
+                    <tr>
+                        <td>Apple Health / Apple Watch data (optional: heart rate, resting HR, HRV, respiratory rate,
+                            blood oxygen, wrist temperature, sleep &amp; sleep stages, active energy, workouts, body
+                            measurements)</td>
+                        <td>To pre-fill Readiness check-ins, calculate your personal baseline, import watch workouts,
+                            and estimate daily energy balance</td>
+                        <td><strong>Stays on your device</strong> for Readiness calculations and is cleared when you
+                            sign out</td>
+                    </tr>
+                    <tr>
+                        <td>Meal text / label text for AI estimation</td>
+                        <td>To estimate calories, protein, carbs, fat, and fibre when you tap Analyse</td>
+                        <td><strong>On-device</strong> when on-device mode is selected; sent securely over HTTPS to a
+                            cloud LLM endpoint only when you choose cloud analysis</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="policy-p">
+            We do <strong>not</strong> collect or store payment card details. Subscription billing and free trials are
+            handled entirely by Apple through StoreKit and the App Store under
+            <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer"
+                class="policy-link">Apple's Privacy Policy</a>.
+        </p>
+
+        <h2 class="policy-h2">4. Apple Health and HealthKit privacy</h2>
+        <p class="policy-p">
+            Connecting Apple Health is <strong>100% optional</strong> — every value in PT Me can be entered manually,
+            and you can grant or revoke individual Apple Health permissions at any time in your iPhone's
+            <strong>Settings</strong> app.
+        </p>
+        <p class="policy-p">In strict accordance with Apple's HealthKit guidelines:</p>
+        <ul class="policy-ul">
+            <li>We <strong>never</strong> sell, rent, or trade data obtained from Apple Health / HealthKit.</li>
+            <li>We <strong>never</strong> use Apple Health data for advertising, marketing, or data-broker purposes.
+            </li>
+            <li>We <strong>never</strong> send Apple Health / HealthKit physiology data to third-party AI or LLM
+                providers.</li>
+            <li>Physiology data derived from Apple Health for your personal Readiness baseline stays on your iPhone and
+                is cleared when you sign out.</li>
+        </ul>
+
+        <h2 class="policy-h2">5. On-device AI vs. cloud LLM nutritional analysis</h2>
+        <p class="policy-p">PT Me gives you control over how plain-language meal logging and nutrition analysis work:
+        </p>
+        <ul class="policy-ul">
+            <li><strong>Private on-device analysis:</strong> Meal descriptions are processed directly on your iPhone.
+                Nothing is sent over the internet.</li>
+            <li><strong>Cloud LLM analysis (optional):</strong> When you choose cloud analysis, only the meal
+                description or nutrition label text needed to estimate nutrients (plus relevant macro/kitchen context
+                when using Make a Meal) is transmitted over an encrypted HTTPS/TLS connection to generate your estimate.
+                We do not include your name, email address, progress photos, or Apple Health physiology data in these
+                requests.</li>
+            <li><strong>Barcode &amp; label scanning:</strong> Scanning a packaged barcode queries standard product
+                nutrition data using only the barcode number. Label photos are read via on-device text recognition
+                first.</li>
+        </ul>
+
+        <h2 class="policy-h2">6. Third parties we rely on</h2>
+        <p class="policy-p">
+            We use a small number of trusted service providers solely to operate PT Me. None of them are permitted to
+            use your information for advertising or their own independent purposes.
+        </p>
+        <div class="table-container">
+            <table class="policy-table">
+                <thead>
+                    <tr>
+                        <th>Provider</th>
+                        <th>Role</th>
+                        <th>What they may process</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Apple</td>
+                        <td>App Store distribution, StoreKit subscriptions &amp; trials, optional Apple Health / Apple
+                            Watch integration, optional anonymous crash diagnostics (if enabled in iOS Settings)</td>
+                        <td>Purchase and subscription status; anonymous crash diagnostics if opted in</td>
+                    </tr>
+                    <tr>
+                        <td>Microsoft Azure</td>
+                        <td>Hosts our backend services, authentication, and encrypted cloud backup/restore</td>
+                        <td>Account email, display name, entitlement status, and your backed-up app data</td>
+                    </tr>
+                    <tr>
+                        <td>Cloud LLM provider <em>(only when you select cloud nutritional analysis)</em></td>
+                        <td>Processes meal descriptions / Make a Meal requests to return nutrition estimates and meal
+                            ideas</td>
+                        <td>Submitted meal text or ingredient/macro request only (no Apple Health data or account
+                            identity)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p class="policy-p">
+            We do not use third-party advertising networks, marketing trackers, or cross-app tracking SDKs in PT Me.
+        </p>
+
+        <h2 class="policy-h2">7. Why we process your information (UK GDPR legal basis)</h2>
+        <p class="policy-p">Under UK GDPR and the Data Protection Act 2018, we rely on:</p>
+        <ul class="policy-ul">
+            <li><strong>Performance of a contract</strong> — to provide your account, subscription/trial, programmes,
+                nutrition estimates, and cloud backup/restore.</li>
+            <li><strong>Explicit consent</strong> — for optional health, body composition, and Apple Health integrations
+                (which you can withdraw at any time in Settings).</li>
+            <li><strong>Legitimate interests</strong> — to keep the service secure, reliable, and answer support emails
+                you send us.</li>
+        </ul>
+
+        <h2 class="policy-h2">8. Data retention, export, and deletion</h2>
+        <ul class="policy-ul">
+            <li>We keep your account and cloud backup data only for as long as your account remains active.</li>
+            <li>You can <strong>export your data</strong> (profile, health metrics, workouts, personal bests, and
+                points) from within the app.</li>
+            <li>You can <strong>delete your cloud data</strong> or <strong>delete your entire account</strong> directly
+                within PT Me, or by emailing <a href="mailto:support@mettleandmindlab.com"
+                    class="policy-link">support@mettleandmindlab.com</a>. Once requested, we delete your account and
+                cloud backup within a reasonable period, except where limited records must be kept by law or for
+                accounting/fraud-prevention purposes.</li>
+            <li>Support emails are used solely to reply to your enquiry and deleted when no longer needed (and in any
+                case within 24 months).</li>
+        </ul>
+
+        <h2 class="policy-h2">9. Our website</h2>
+        <p class="policy-p">
+            The PT Me website does not use cookies for tracking or advertising. Our web host (Microsoft Azure Static Web
+            Apps) may retain standard server logs, such as IP addresses and pages visited, for security purposes for up
+            to 30 days.
+        </p>
+
+        <h2 class="policy-h2">10. Your rights</h2>
+        <p class="policy-p">Under UK data protection law, you have the right to:</p>
+        <ul class="policy-ul">
+            <li>Access the personal information we hold about you;</li>
+            <li>Correct inaccurate information;</li>
+            <li>Request deletion of your account and cloud data;</li>
+            <li>Restrict or object to certain processing;</li>
+            <li>Receive a copy of your data in a portable format;</li>
+            <li>Withdraw consent at any time where processing relies on consent.</li>
+        </ul>
+        <p class="policy-p">
+            To exercise any of these rights, email <a href="mailto:support@mettleandmindlab.com"
+                class="policy-link">support@mettleandmindlab.com</a> or use the data export and deletion controls inside
+            PT Me. If you are unhappy with our response, you have the right to complain to the UK
+            <a href="https://ico.org.uk/" target="_blank" rel="noopener noreferrer" class="policy-link">Information
+                Commissioner's Office (ICO)</a>.
+        </p>
+
+        <h2 class="policy-h2">11. Adults only (18+)</h2>
+        <p class="policy-p">
+            PT Me is designed for adults aged <strong>18 and over</strong>. We do not knowingly collect personal
+            information from anyone under 18. If you believe someone under 18 has created an account, please email
+            <a href="mailto:support@mettleandmindlab.com" class="policy-link">support@mettleandmindlab.com</a> so we can
+            delete it promptly.
+        </p>
+
+        <h2 class="policy-h2">12. Security and international transfers</h2>
+        <p class="policy-p">
+            We protect data in transit using HTTPS/TLS encryption and use industry-standard cloud security controls on
+            Microsoft Azure. Where service providers operate infrastructure outside the UK, appropriate safeguards (such
+            as Standard Contractual Clauses) are maintained as required under UK GDPR.
+        </p>
+
+        <h2 class="policy-h2">13. Changes to this policy</h2>
+        <p class="policy-p">
+            We may update this policy as PT Me evolves. When we do, we will update the "Last updated" date at the top of
+            this page and highlight significant changes in the app or on the website.
+        </p>
+
+        <h2 class="policy-h2">14. Contact</h2>
+        <p class="policy-p"><strong>Email:</strong> <a href="mailto:support@mettleandmindlab.com"
+                class="policy-link">support@mettleandmindlab.com</a></p>
+        <p class="policy-p"><strong>Company:</strong> Peak Geek Ltd, trading as Mettle &amp; Mind Labs</p>
+        <p class="policy-p"><strong>Location:</strong> Sheffield, United Kingdom</p>
+
+        <div class="policy-footer-nav">
+            <a href="ptme.html" class="policy-back-btn">
+                <span>&#8592;</span> Back to PT Me
+            </a>
+            <button class="policy-action-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+                <span>&#8593;</span> Back to top
+            </button>
+        </div>
+    </div>
+
+</body>
+
+</html>
