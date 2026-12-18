@@ -4,12 +4,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PT Me: Personal training, nutrition, daily habits &amp; recovery on iPhone</title>
+    <title>PT Me: Fitness built around your normal, not the average</title>
     <meta name="description"
-        content="A coach in your pocket built around you. 12 progressive levels, on-device or cloud AI meal logging, personal-baseline Readiness, and daily habits.">
-    <meta property="og:title" content="PT Me — Your coach in your pocket. Built around you.">
+        content="Workouts, meals, daily habits, and personal recovery in one iPhone app — no wearable needed. Useful from day one, personal by week four. 14-day free trial.">
+    <meta property="og:title" content="PT Me — Fitness built around your normal, not the average.">
     <meta property="og:description"
-        content="Training, nutrition, daily habits, and recovery in one joined-up iPhone app that learns what is normal for you. 14-day free trial.">
+        content="Workouts, meals, daily habits, and recovery in one iPhone app that learns how your body responds — no wearable needed and no guilt. 14-day free trial.">
     <meta property="og:type" content="website">
     <meta property="og:image" content="images/PTMeCard.png">
     <link rel="icon" type="image/png" href="images/PTMeIcon.png">
@@ -233,6 +233,17 @@
             color: var(--text-muted);
             font-size: 0.86rem;
             font-weight: 600;
+        }
+
+        .hero-trial-note {
+            margin: -6px 0 18px;
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            font-weight: 600;
+        }
+
+        .hero-trial-note strong {
+            color: var(--accent-dark);
         }
 
         .cta-row {
@@ -809,30 +820,26 @@
                 <div class="hero-brand-row">
                     <img src="images/PTMeIcon.png" alt="PT Me app icon" class="hero-app-icon">
                     <div class="hero-wordmark">PT <span>Me</span></div>
-                    <span class="platform-badge">iPhone &middot; Wearable tracker optional</span>
+                    <span class="platform-badge">For beginners to athletes &middot; iPhone &middot; No wearable
+                        required</span>
                 </div>
-                <h2>A coach in your pocket. <span>Built around you.</span></h2>
+                <h2>Fitness built around your normal, <span>not the average.</span></h2>
                 <p class="hero-sub">
-                    Most fitness apps coach the average person. PT Me brings your training, nutrition, daily habits, and
-                    recovery into one joined-up app — learning what is normal for you, without ever shaming a missed
-                    day.
+                    PT Me brings your workouts, meals, daily habits, and recovery into one app that learns how your body
+                    responds — useful from day one, truly personal by week four, and never shaming a missed day.
                 </p>
-                <div>
-                    <a href="#download" class="trial-pill"
-                        aria-label="14-day free trial, then £9.99 per month or £69.99 per year">
-                        <span class="trial-tag">14-Day Free Trial</span>
-                        <span class="trial-price">&pound;9.99/month or &pound;69.99/year</span>
-                    </a>
-                </div>
                 <div class="cta-row">
                     <!-- Replace #download with the live App Store URL -->
                     <a href="#download" class="btn-primary" id="hero-cta">Download on the App Store</a>
-                    <a href="#train" class="btn-secondary">See how it works</a>
+                    <a href="#readiness" class="btn-secondary">See how it works</a>
                 </div>
+                <p class="hero-trial-note"><strong>14-day free trial</strong> &middot; cancel anytime &middot; <a
+                        href="#overview" style="color: var(--accent-dark); text-decoration: underline;">See pricing</a>
+                </p>
                 <div class="trust-chips">
-                    <span><span class="tick">&#10003;</span> 12 progressive levels</span>
-                    <span><span class="tick">&#10003;</span> On-device or cloud AI nutrition</span>
-                    <span><span class="tick">&#10003;</span> Rest days count</span>
+                    <span><span class="tick">&#10003;</span> No Apple Watch needed</span>
+                    <span><span class="tick">&#10003;</span> Built from Olympic-sport monitoring</span>
+                    <span><span class="tick">&#10003;</span> Rest days &amp; setbacks built in</span>
                 </div>
             </div>
 
@@ -859,8 +866,64 @@
             </div>
         </section>
 
-        <!-- Visual Row 1: Assessment & Training -->
-        <section class="feature-row" id="train">
+        <!-- Visual Row 1: Personal-Baseline Readiness (The Core Moat) -->
+        <section class="feature-row single-phone" id="readiness">
+            <div class="row-media">
+                <div class="iphone-single">
+                    <div class="device-frame"
+                        onclick="openLightbox('images/ptme-readiness-log.png', 'PT Me Log Readiness morning check-in with sleep, resting heart rate, hydration, mood and energy')">
+                        <img src="images/ptme-readiness-log.png"
+                            alt="PT Me Log Readiness screen showing sleep hours and quality synced from Apple Health, overnight resting heart rate, hydration colour picker, and mood, energy, and soreness ratings">
+                    </div>
+                    <div class="mini-caption">1-minute morning check-in</div>
+                </div>
+            </div>
+
+            <div class="row-copy">
+                <span class="row-kicker">1 &middot; Personal Readiness</span>
+                <h3>Know when to push — and when to ease off</h3>
+                <p class="row-lead">
+                    Built from the founder's background monitoring Olympic-level athletes, simplified into a one-minute
+                    morning check-in that compares you with <em>you</em> — not a textbook average.
+                </p>
+                <ul class="row-bullets">
+                    <li><strong>Useful on day one, personal by week four:</strong> tracks sleep, resting heart rate,
+                        hydration, mood, energy, and soreness — giving honest early estimates while it learns your real
+                        normal over 28 days.</li>
+                    <li><strong>Never a black box:</strong> clear <em>"Why this score"</em> chips show exactly what
+                        pulled your 0–100 score up or down.</li>
+                    <li><strong>Advice tied to today's workout:</strong> combines how you feel with how hard you've been
+                        training to tell you whether to train as planned, trim volume, keep it easy, or rest — and spots
+                        unusual dips in your recovery so you know when to ease off early.</li>
+                    <li><strong>No wearable required:</strong> log everything by hand in about a minute, or connect
+                        Apple Health / Apple Watch to fill in sleep, heart rate, and workouts automatically.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Visual Row 2: Assessment & Training -->
+        <section class="feature-row reverse" id="train">
+            <div class="row-copy">
+                <span class="row-kicker">2 &middot; Train at Your Level</span>
+                <h3>A real coach's plan, shaped around your life</h3>
+                <p class="row-lead">
+                    Go from download to a programme matched to your level in three minutes — whether you're starting
+                    from scratch (Level 1) or training to compete (Level 12).
+                </p>
+                <ul class="row-bullets">
+                    <li><strong>Built for your kit &amp; goals:</strong> 9 programme types (from Strength and Mobility
+                        to Cardio and Rehab) filtered by what you actually have — barbell, dumbbells, resistance bands,
+                        bodyweight, or cardio kit.</li>
+                    <li><strong>One-tap Swap &amp; 90+ demo videos:</strong> sore joint or busy gym? Swap any exercise
+                        for an equivalent movement without changing the rest of your plan.</li>
+                    <li><strong>Tracks whether you're ramping up too fast:</strong> compares this week's workload with
+                        your last month, telling you when there's room to push and when to back off.</li>
+                    <li><strong>Kind when life happens:</strong> planned rest days earn full credit, custom or Apple
+                        Watch workouts count, and a temporary lower level protects your place if you're ill or injured.
+                    </li>
+                </ul>
+            </div>
+
             <div class="row-media">
                 <div class="iphone-pair">
                     <div>
@@ -869,7 +932,7 @@
                             <img src="images/ptme-assessment.png"
                                 alt="PT Me Fitness Assessment Question 1 of 12 asking Can you do 10 consecutive push-ups from your feet with Yes and No buttons">
                         </div>
-                        <div class="mini-caption">Quick capability assessment</div>
+                        <div class="mini-caption">Quick capability check</div>
                     </div>
                     <div>
                         <div class="device-frame"
@@ -881,92 +944,38 @@
                     </div>
                 </div>
             </div>
-
-            <div class="row-copy">
-                <span class="row-kicker">1 &middot; Train at Your Level</span>
-                <h3>A real coach's logic, with the freedom to adapt</h3>
-                <p class="row-lead">
-                    Go from download to a level-matched plan in three minutes — from complete beginner (Level 1) to
-                    competition-ready athlete (Level 12).
-                </p>
-                <ul class="row-bullets">
-                    <li><strong>Built for your kit &amp; goals:</strong> 9 programme types (Strength, Hypertrophy, Power,
-                        Mobility, Rehab and more) with equipment filters for Barbell, Dumbbells, Bands, Bodyweight, and
-                        CV.</li>
-                    <li><strong>One-tap Swap &amp; 90+ demo videos:</strong> sore joint or busy gym? Swap any exercise
-                        for an equivalent movement without altering your programme.</li>
-                    <li><strong>Smart training-load tracking:</strong> monitors session load and 7-day vs. 28-day
-                        acute:chronic workload ratio (ACWR) to help use windows of opportunity and minimise risk.</li>
-                    <li><strong>Kind when life happens:</strong> planned rest days earn credit, custom or Apple Watch
-                        workouts count, and temporary lower level work protects your place if you're ill or injured.</li>
-                </ul>
-            </div>
         </section>
 
-        <!-- Visual Row 2: Nutrition & Make a Meal -->
-        <section class="feature-row single-phone reverse" id="nourish">
+        <!-- Visual Row 3: Nutrition & Make a Meal -->
+        <section class="feature-row single-phone" id="nourish">
+            <div class="row-media">
+                <div class="iphone-single">
+                    <div class="device-frame"
+                        onclick="openLightbox('images/ptme-nourish-macros.png', 'PT Me personalised daily calorie and macro targets screen')">
+                        <img src="images/ptme-nourish-macros.png"
+                            alt="PT Me Macro Targets screen showing daily calories, protein, carbs, fat, and fibre targets calculated from body measurements and training">
+                    </div>
+                    <div class="mini-caption">Personalised daily targets</div>
+                </div>
+            </div>
+
             <div class="row-copy">
-                <span class="row-kicker">2 &middot; Nourish Without the Admin</span>
+                <span class="row-kicker">3 &middot; Nourish Without the Admin</span>
                 <h3>Describe it, scan it, or let PT Me build it for you</h3>
                 <p class="row-lead">
-                    Fuel your training with clear estimates and personalised targets — no endless food-database
-                    searching.
+                    Fuel your training with clear estimates and personal targets — no endless searching through food
+                    databases.
                 </p>
                 <ul class="row-bullets">
                     <li><strong>Log meals in seconds:</strong> type or dictate what you ate in plain English, scan a
-                        barcode, or photograph a nutrition label.</li>
-                    <li><strong>Your choice of AI privacy:</strong> run nutritional analysis privately
-                        <strong>on-device</strong>, or via cloud LLM whenever you choose.</li>
-                    <li><strong>Smart macro targets:</strong> tailored to your goal, training load, and body metrics —
-                        with built-in calorie safety floors and automatic Apple Health sync.</li>
-                    <li><strong>Make a Meal from your Kitchen:</strong> generates three quick, real-food ideas (under 30
-                        minutes, 8 or fewer ingredients) matched to your remaining macros using ingredients you already
-                        have.</li>
-                </ul>
-            </div>
-
-            <div class="row-media">
-                <div class="iphone-single">
-                    <div class="device-frame"
-                        onclick="openLightbox('images/ptme-nourish-macros.png', 'PT Me personalised Macro Targets screen showing calories, protein, carbs, fat, fiber, TDEE and Lean Body Mass')">
-                        <img src="images/ptme-nourish-macros.png"
-                            alt="PT Me Macro Targets screen showing 2,040 kcal/day with Protein, Carbs, Fat, and Fiber tiles plus TDEE and Lean Body Mass">
-                    </div>
-                    <div class="mini-caption">Personalised macros &amp; TDEE</div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Visual Row 3: Personal-Baseline Readiness -->
-        <section class="feature-row single-phone" id="readiness">
-            <div class="row-media">
-                <div class="iphone-single">
-                    <div class="device-frame"
-                        onclick="openLightbox('images/ptme-readiness-log.png', 'PT Me Log Readiness morning check-in with Apple Health sleep stages, resting heart rate, hydration, mood and energy')">
-                        <img src="images/ptme-readiness-log.png"
-                            alt="PT Me Log Readiness screen showing sleep hours and quality synced from Apple Health, overnight resting heart rate, hydration colour picker, and mood, energy, and soreness ratings">
-                    </div>
-                    <div class="mini-caption">1-minute morning check-in</div>
-                </div>
-            </div>
-
-            <div class="row-copy">
-                <span class="row-kicker">3 &middot; Readiness &amp; Recovery</span>
-                <h3>Know when to push — and when to ease off</h3>
-                <p class="row-lead">
-                    Built on pofessional elite-athlete monitoring processes, simplified into a morning check-in that compares
-                    you with <em>you</em>, not an average textbook.
-                </p>
-                <ul class="row-bullets">
-                    <li><strong>0–100 personal Readiness score:</strong> measures sleep, resting heart rate, HRV,
-                        hydration, mood, energy, and soreness against your own recent baseline.</li>
-                    <li><strong>Never a black box:</strong> clear <em>"Why this score"</em> chips show exactly what
-                        pulled your score up or down, and tell you honestly while your baseline is still building.</li>
-                    <li><strong>Advice tied to today's workout:</strong> blends recovery with your training load to
-                        recommend training as planned, trimming volume, keeping it easy, or resting — with early-warning
-                        flags for illness.</li>
-                    <li><strong>Apple Watch optional:</strong> auto-fills sleep stages, overnight resting HR, HRV, and
-                        workouts from Apple Health, or log everything manually.</li>
+                        barcode, or snap a photo of a nutrition label.</li>
+                    <li><strong>Private on-device or online AI:</strong> run nutritional estimates privately
+                        <strong>on your iPhone</strong>, or use online AI whenever you want deeper detail.</li>
+                    <li><strong>Targets matched to your body &amp; goal:</strong> daily calories, protein, carbs, fat,
+                        and fibre tailored to your training load — with sensible minimum calorie floors built in.</li>
+                    <li><strong>Make a Meal from what you have:</strong> suggests three quick, real-food meals (under 30
+                        minutes, 8 or fewer ingredients) that fit what you still need today using ingredients already in
+                        your kitchen.</li>
                 </ul>
             </div>
         </section>
@@ -975,19 +984,19 @@
         <section class="feature-row reverse" id="daily">
             <div class="row-copy">
                 <span class="row-kicker">4 &middot; Daily Habits &amp; Progress</span>
-                <h3>Small daily habits that compound over time</h3>
+                <h3>Small daily habits that grow with you</h3>
                 <p class="row-lead">
-                    Three short checklists — Wellness, Nutrition, and Maintenance — that unlock gradually as your level
-                    rises.
+                    Three short daily checklists — Wellness, Nutrition, and Maintenance — that unlock gradually as your
+                    level rises.
                 </p>
                 <ul class="row-bullets">
-                    <li><strong>Never overwhelming:</strong> start with simple foundational habits and unlock more as
-                        you progress through Levels 1 to 12.</li>
-                    <li><strong>Explains the why:</strong> every habit includes an info card showing what it is, how to
+                    <li><strong>Never overwhelming:</strong> start with a handful of simple foundations and unlock new
+                        habits naturally across Levels 1 to 12.</li>
+                    <li><strong>Explains the why:</strong> every habit includes a clear card showing what it is, how to
                         do it, and why it supports long-term health.</li>
-                    <li><strong>Consistency over perfection:</strong> earn daily points across training and habits,
-                        keep streaks alive through planned rest days, track 1RM/3RM personal bests, and set SMART goals.
-                    </li>
+                    <li><strong>Consistency over perfection:</strong> earn daily points across workouts and habits,
+                        keep streaks alive through planned rest days, track strength personal bests, and set realistic
+                        goals with clear dates.</li>
                 </ul>
             </div>
 
@@ -1013,46 +1022,46 @@
             </div>
         </section>
 
-        <!-- Compact 4-Pillar Overview Table -->
+        <!-- Outcome-Focused Summary Table -->
         <section class="section-panel" id="overview">
-            <span class="row-kicker">One Joined-Up App</span>
-            <h3 class="section-title">Everything working together</h3>
-            <p class="section-intro">Training, nutrition, habits, and recovery talk to each other — so your Home ring,
-                calendar, and daily advice always reflect the full picture.</p>
+            <span class="row-kicker">What You Get</span>
+            <h3 class="section-title">Training, food, habits, and recovery — pulling in the same direction</h3>
+            <p class="section-intro">No switching between four separate apps — your workouts, meals, daily habits, and
+                recovery all feed the same daily plan.</p>
 
             <div class="table-container">
                 <table class="compare-table">
                     <thead>
                         <tr>
                             <th>Area</th>
-                            <th>What you get</th>
+                            <th>How it helps you</th>
                         </tr>
                     </thead>
                     <tbody>
                         <tr>
-                            <td>Train</td>
-                            <td>12 levels, 9 programme types, equipment filters, 90+ demo videos, one-tap Swap, timers,
-                                custom &amp; watch workouts, 1RM/3RM personal bests, and ACWR workload tracking.</td>
+                            <td>Recovery &amp; Readiness</td>
+                            <td>Tells you each morning whether to push, trim back, or rest — measured against your own
+                                normal rather than a generic rule.</td>
                         </tr>
                         <tr>
-                            <td>Nourish</td>
-                            <td>Plain-English meal logging, barcode &amp; label scanners, choice of on-device or cloud
-                                LLM analysis, personalised macro targets, Kitchen inventory, and Make a Meal.</td>
+                            <td>Training</td>
+                            <td>Level-matched workouts (Levels 1–12) filtered by your kit, with 90+ demo videos,
+                                one-tap exercise swaps, strength personal bests, and rest days that earn credit.</td>
                         </tr>
                         <tr>
-                            <td>Readiness (Me)</td>
-                            <td>Daily 0–100 personal-baseline score, <em>Why this score</em> chips, load-aware Today's
-                                Advice, body metrics &amp; progress photos, SMART goals, and Apple Health sync.</td>
+                            <td>Nutrition</td>
+                            <td>Log meals in plain English, by barcode, or by label photo — and get three quick meal
+                                ideas matched to your daily targets using what's already in your kitchen.</td>
                         </tr>
                         <tr>
                             <td>Daily Habits</td>
-                            <td>Level-unlocked Wellness, Nutrition, and Maintenance tasks with clear guides, points,
-                                guilt-free streaks, and an interactive activity calendar.</td>
+                            <td>Short, level-matched Wellness, Nutrition, and Maintenance checklists that build
+                                consistency without streaks breaking on rest days.</td>
                         </tr>
                         <tr>
                             <td>Pricing</td>
                             <td><strong>14-day free trial</strong>, then <strong>&pound;9.99/month</strong> or
-                                <strong>&pound;69.99/year</strong> — everything included.</td>
+                                <strong>&pound;69.99/year</strong> — everything included, no wearable needed.</td>
                         </tr>
                     </tbody>
                 </table>
@@ -1064,20 +1073,20 @@
             <span class="row-kicker">Privacy &amp; Honesty</span>
             <h3>Private by choice. Honest about every number.</h3>
             <p>
-                Physiology data derived from Apple Health for your Readiness score stays on your iPhone. For nutritional
-                analysis, you choose between private <strong>on-device AI</strong> or cloud LLM analysis. Your progress
-                can be backed up and exported whenever you need, with zero adverts.
+                Physiology data from Apple Health used for your Readiness score stays on your iPhone. For nutritional
+                analysis, you choose between private <strong>on-device AI</strong> or online AI. Your progress can be
+                backed up and exported whenever you need, with zero adverts.
             </p>
             <div class="reassurance-pills">
-                <span class="sg-pill">On-Device or Cloud AI Choice</span>
+                <span class="sg-pill">On-Device or Online AI Choice</span>
                 <span class="sg-pill">Apple Health Stays On-Device</span>
                 <span class="sg-pill">Export &amp; Delete Your Data</span>
                 <span class="sg-pill">No Adverts or Guilt Trips</span>
             </div>
             <div class="care-note">
-                <strong>Honest guidance note:</strong> PT Me's readiness scores, training-load charts, and AI nutrition
-                breakdowns are coaching guidance and estimates — not medical advice, diagnosis, or laboratory
-                measurements. Always consult a healthcare professional regarding injury, illness, or medical conditions.
+                <strong>Honest guidance note:</strong> PT Me's readiness scores, training-load guidance, and nutrition
+                breakdowns are coaching estimates — not medical advice, diagnosis, or laboratory measurements. Always
+                consult a healthcare professional regarding injury, illness, or medical conditions.
             </div>
         </section>
 
@@ -1088,29 +1097,29 @@
 
             <div class="faq-list">
                 <details class="faq-item">
-                    <summary>Do I need an Apple Watch?</summary>
+                    <summary>Do I need an Apple Watch or fitness tracker?</summary>
                     <p>No. Apple Watch and Apple Health are completely optional — if connected, they auto-fill sleep,
-                        heart rate, HRV, and workouts, or you can enter everything manually in about a minute.</p>
+                        heart rate, and workouts, or you can log everything by hand in about a minute.</p>
                 </details>
 
                 <details class="faq-item">
                     <summary>I'm a complete beginner — is PT Me too advanced for me?</summary>
-                    <p>Not at all. The quick 12-question assessment places you in the right starting band (Levels 1–12),
-                        so beginners start with approachable Foundation workouts and simple daily habits that grow at
-                        their pace.</p>
+                    <p>Not at all. The quick 12-question check places you in the right starting band (Levels 1–12), so
+                        beginners start with approachable Foundation workouts and simple daily habits that grow at their
+                        own pace.</p>
                 </details>
 
                 <details class="faq-item">
                     <summary>How does meal analysis handle my privacy?</summary>
-                    <p>You stay in control: nutritional analysis can run privately <strong>on-device</strong> so your
-                        meal descriptions stay on your iPhone, or via cloud LLM if you prefer.</p>
+                    <p>You stay in control: nutritional analysis can run privately <strong>on your iPhone</strong> so
+                        meal descriptions never leave your device, or via online AI if you prefer.</p>
                 </details>
 
                 <details class="faq-item">
                     <summary>What happens if I miss a day, or get ill or injured?</summary>
                     <p>PT Me never shames a missed day. Planned rest days earn training points and keep streaks intact,
-                        and you can drop to a temporary injury/illness level that gently brings you back without losing
-                        your place.</p>
+                        and you can drop to a temporary injury or illness level that gently brings you back without
+                        losing your place.</p>
                 </details>
 
                 <details class="faq-item">
